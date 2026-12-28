@@ -1,16 +1,42 @@
-## Hi there 👋
+Hi there! 👋 I'm Kokila
 
-<!--
-**kokilachinna56-wq/kokilachinna56-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology Student
+🏫 DMI College of Engineering
 
-Here are some ideas to get you started:
+💫 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Java and Python.
+- 💻 Interested in Web Development.
+- 🤖 Passionate about Artificial Intelligence.
+- 🚀 Love building creative and useful projects.
+- 🎯 Aspiring AI Engineer.
+
+🛠️ Technical Skills
+
+- Java
+- Python (Learning)
+- HTML
+- CSS
+- JavaScript (Learning)
+
+📂 My Projects
+
+- Smart City – Civic Issue Management Platform
+- Car Task – Web Development Project
+-Future twin-career prediction and skill analyzer
+-Safeher-safe route prediction 
+
+🎯 My Goals
+
+- Improve my coding skills.
+- Build innovative AI applications.
+- Solve real-world problems through technology.
+- Become a successful AI Engineer.
+
+📫 Contact Me
+
+📧 kokilachinna56@gmail.com
+
+---
+
+⭐ Code | Learn | Build | Repeat
